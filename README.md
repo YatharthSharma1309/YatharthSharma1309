@@ -1,6 +1,6 @@
-﻿## Hi, I'm Yatharth Sharma
+## Hi, I'm Yatharth Sharma
 
-**Full-Stack Developer** · AI & LLM integrations · React/TypeScript · Next.js
+**AI Full-Stack Engineer** · React/TypeScript · Next.js · FastAPI · RAG/LLM
 
 Production experience at **Whilter.AI** — shipped React/TypeScript UIs, REST APIs, and LLM-powered features on a live AI product.
 
@@ -14,7 +14,7 @@ Production experience at **Whilter.AI** — shipped React/TypeScript UIs, REST A
 
 ### Stack
 
-`React` `TypeScript` `Next.js` `Node.js` `Prisma` `PostgreSQL` `RAG` `OpenRouter` `Clerk`
+`React` `TypeScript` `Next.js` `FastAPI` `Node.js` `Prisma` `PostgreSQL` `RAG` `OpenRouter` `Clerk`
 
 ### Links
 
